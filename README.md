@@ -159,4 +159,4 @@ docker compose down -v    # полностью удалить контейнер
 
 ## Соавторы
 
-- [xyldn00](https://github.com/xyldn00)
+- [Gidret](https://github.com/Gidret)
